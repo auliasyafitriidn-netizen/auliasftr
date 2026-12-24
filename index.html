@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Universitas Samudra Biru</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top" data-bs-theme="dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">⚓ Universitas Samudra Biru</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Buka menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto me-3">
+        <li><a class="nav-link" href="#program">Program studi</a></li>
+        <li><a class="nav-link" href="#kabar">Berita dan agenda</a></li>
+      </ul>
+      <button id="tombolTema" class="btn btn-outline-light btn-sm me-2"></button>
+      <button class="btn btn-jingga btn-sm" data-bs-toggle="modal" data-bs-target="#daftar">Daftar</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="surya"></div><span class="gelembung" aria-hidden="true" style="left:6%;width:14px;height:14px;animation-delay:-1s"></span><span class="gelembung" aria-hidden="true" style="left:22%;width:8px;height:8px;animation-delay:-5s"></span><span class="gelembung" aria-hidden="true" style="left:47%;width:18px;height:18px;animation-delay:-3s"></span><span class="gelembung" aria-hidden="true" style="left:63%;width:10px;height:10px;animation-delay:-7s"></span><span class="gelembung" aria-hidden="true" style="left:78%;width:22px;height:22px;animation-delay:-2s"></span><span class="gelembung" aria-hidden="true" style="left:92%;width:12px;height:12px;animation-delay:-6s"></span>
+  <div class="container isi pt-5">
+    <h1 class="col-lg-9">Berlayar menuju masa depanmu</h1>
+    <p class="fs-5 col-lg-6">Penerimaan mahasiswa baru Gelombang 1 ditutup dalam <strong id="sisa"></strong> hari.</p>
+    <button class="btn btn-jingga btn-lg me-2 mb-2" data-bs-toggle="modal" data-bs-target="#daftar">Daftar sekarang</button>
+    <a class="btn btn-outline-secondary btn-lg mb-2" href="#program">Lihat program studi</a>
+  </div>
+  <svg viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <path d="M880 250 900 90h50l20 160z" fill="#fff"/><path d="M894 138h62l4 34h-70zM889 190h72l4 30h-80zM895 90l30-35 30 35z" fill="#ff6f61"/><rect x="908" y="90" width="34" height="24" fill="#ffd45c"/>
+    <g class="kapal"><path d="M400 215h250l-35 55H440z" fill="#06384a"/><path d="M520 60v150H430z" fill="#ff6f61"/><path d="M532 90v120h85z" fill="#fff"/></g>
+    <path class="ombak" d="M-40 250q80-40 160 0t160 0t160 0t160 0t160 0t160 0t160 0t160 0V300H-40Z" fill="#14919b"/>
+    <path d="M0 275q100-30 200 0t200 0t200 0t200 0t200 0t200 0V300H0Z" fill="#06384a"/>
+  </svg>
+</header>
+
+<main>
+  <div class="statistik py-5"><div class="container">
+    <div class="row text-center g-4">
+      <div class="col-6 col-md-3"><div class="angka" data-n="4500" data-s="+">0</div>Mahasiswa aktif</div>
+      <div class="col-6 col-md-3"><div class="angka" data-n="6">0</div>Program studi</div>
+      <div class="col-6 col-md-3"><div class="angka" data-n="180">0</div>Dosen</div>
+      <div class="col-6 col-md-3"><div class="angka" data-n="92" data-s="%">0</div>Lulusan terserap kerja</div>
+    </div>
+  </div></div>
+
+  <section id="program" class="container py-4">
+    <h2>Pilih program studimu</h2>
+    <div class="nav nav-pills my-3" id="filter">
+      <button class="nav-link active" data-f="semua">Semua</button>
+      <button class="nav-link" data-f="tek">Teknik dan sains</button>
+      <button class="nav-link" data-f="eko">Bisnis maritim</button>
+      <button class="nav-link" data-f="sos">Wisata dan hukum</button>
+    </div>
+    <div class="row g-4" id="kartu"></div>
+  </section>
+
+  <section class="container py-5"><h2 class="mb-4">Empat langkah jadi mahasiswa</h2><ol class="alur row g-4"><li class="col-sm-6 col-lg-3"><h3 class="h5">Isi formulir</h3><p>Masukkan data diri dan pilih program studi.</p></li><li class="col-sm-6 col-lg-3"><h3 class="h5">Unggah berkas</h3><p>Siapkan ijazah atau rapor dan kartu identitas.</p></li><li class="col-sm-6 col-lg-3"><h3 class="h5">Ikuti seleksi</h3><p>Tes potensi akademik dan wawancara singkat.</p></li><li class="col-sm-6 col-lg-3"><h3 class="h5">Daftar ulang</h3><p>Konfirmasi kursimu dan ikuti orientasi.</p></li></ol><button class="btn btn-jingga btn-lg" data-bs-toggle="modal" data-bs-target="#daftar">Mulai pendaftaran</button></section>
+
+  <section id="kabar" class="container py-5">
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <h2>Berita kampus</h2>
+        <div id="geser" class="carousel slide rounded-4 overflow-hidden text-white" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active"><div class="berita p-5 d-flex flex-column justify-content-end" style="background:linear-gradient(135deg,#06384a,#14919b)"><h3>Tim mahasiswa juara lomba kapal tanpa awak</h3><p>Kapal pembersih sampah laut karya mereka meraih peringkat pertama.</p></div></div>
+            <div class="carousel-item"><div class="berita p-5 d-flex flex-column justify-content-end" style="background:linear-gradient(135deg,#8c2f27,#d9574a)"><h3>Laboratorium biota laut dibuka</h3><p>Ruang praktik untuk meneliti karang dan ikan.</p></div></div>
+            <div class="carousel-item"><div class="berita p-5 d-flex flex-column justify-content-end" style="background:linear-gradient(135deg,#064e3b,#0f8a6a)"><h3>Pengabdian di desa binaan</h3><p>Dosen dan mahasiswa melatih nelayan mengolah hasil tangkapan.</p></div></div>
+          </div>
+          <button class="carousel-control-prev" data-bs-target="#geser" data-bs-slide="prev" aria-label="Sebelumnya"><span class="carousel-control-prev-icon"></span></button>
+          <button class="carousel-control-next" data-bs-target="#geser" data-bs-slide="next" aria-label="Berikutnya"><span class="carousel-control-next-icon"></span></button>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <h2>Agenda</h2>
+        <div class="accordion" id="agenda">
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#a1">15 Januari 2027: Open house</button></h3><div id="a1" class="accordion-collapse collapse show" data-bs-parent="#agenda"><div class="accordion-body">Tur kampus, konsultasi prodi, dan demo karya mahasiswa.</div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a2">20 Februari 2027: Seminar maritim</button></h3><div id="a2" class="accordion-collapse collapse" data-bs-parent="#agenda"><div class="accordion-body">Membahas ekonomi biru untuk warga pesisir.</div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a3">31 Maret 2027: Gelombang 1 ditutup</button></h3><div id="a3" class="accordion-collapse collapse" data-bs-parent="#agenda"><div class="accordion-body">Lengkapi berkas pendaftaran sebelum tanggal ini.</div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pmb text-center py-4">Website Aulia Syahfitri.</footer>
+
+<div class="modal fade" id="info" tabindex="-1" aria-labelledby="namaProdi" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <div class="modal-header"><h3 class="modal-title fs-5" id="namaProdi"></h3><button class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
+    <div class="modal-body" id="prospek"></div>
+    <div class="modal-footer"><button class="btn btn-jingga" data-bs-toggle="modal" data-bs-target="#daftar">Daftar di prodi ini</button></div>
+  </div></div>
+</div>
+
+<div class="modal fade" id="daftar" tabindex="-1" aria-labelledby="judulDaftar" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><form class="modal-content" id="formDaftar" novalidate>
+    <div class="modal-header"><h3 class="modal-title fs-5" id="judulDaftar">Pendaftaran mahasiswa baru</h3><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
+    <div class="modal-body">
+      <label class="form-label" for="nama">Nama lengkap</label><input class="form-control mb-3" id="nama" required>
+      <label class="form-label" for="email">Email</label><input class="form-control mb-3" id="email" type="email" required>
+      <label class="form-label" for="pilih">Program studi</label><select class="form-select" id="pilih" required></select>
+    </div>
+    <div class="modal-footer"><button class="btn btn-jingga">Kirim pendaftaran</button></div>
+  </form></div>
+</div>
+
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div class="toast" id="toast" role="status"><div class="toast-body">Formulir sudah lengkap. Ini simulasi, data belum dikirim.</div></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+
+// Data program studi: [kelompok, ikon, nama, deskripsi, prospek]
+const prodi = [
+  ['tek','🚢','Teknik Perkapalan','Merancang kapal yang aman dan efisien.','Perancang kapal, surveyor, insinyur galangan'],
+  ['tek','🐠','Ilmu Kelautan','Meneliti ekosistem laut dan pesisir.','Peneliti, konsultan lingkungan, pengelola konservasi'],
+  ['eko','⚓','Manajemen Pelabuhan','Mengatur arus barang dan logistik laut.','Manajer logistik, operator pelabuhan, ekspor impor'],
+  ['eko','🐟','Agribisnis Perikanan','Mengembangkan usaha hasil laut.','Wirausaha, manajer budidaya, analis pasar'],
+  ['sos','🏝️','Pariwisata Bahari','Mengelola wisata pesisir yang berkelanjutan.','Pengelola destinasi, pemandu selam, perencana wisata'],
+  ['sos','⚖️','Hukum Maritim','Memahami aturan pelayaran dan wilayah laut.','Konsultan hukum, staf pelayaran, analis kebijakan']
+];
+
+// Kartu program studi dan filter
+function tampil(f) {
+  $('kartu').innerHTML = prodi.map((p, i) => ({ p, i })).filter(({ p }) => f === 'semua' || p[0] === f).map(({ p, i }) => `
+    <div class="col-sm-6 col-lg-4"><button class="card prodi h-100 w-100 text-start p-4" data-i="${i}" data-bs-toggle="modal" data-bs-target="#info">
+      <span class="fs-1" aria-hidden="true">${p[1]}</span><span class="h4 d-block mt-3">${p[2]}</span><span>${p[3]}</span>
+    </button></div>`).join('');
+}
+$('filter').onclick = e => {
+  const tombol = e.target.closest('[data-f]');
+  if (!tombol) return;
+  for (const b of $('filter').children) b.classList.toggle('active', b === tombol);
+  tampil(tombol.dataset.f);
+};
+$('kartu').onclick = e => {
+  const kartu = e.target.closest('[data-i]');
+  if (!kartu) return;
+  const p = prodi[kartu.dataset.i];
+  $('namaProdi').textContent = p[2];
+  $('prospek').textContent = 'Prospek karier: ' + p[4] + '.';
+  $('pilih').value = p[2];
+};
+$('pilih').innerHTML = '<option value="">Pilih program studi</option>' + prodi.map(p => `<option>${p[2]}</option>`).join('');
+
+// Hitung mundur pendaftaran
+$('sisa').textContent = Math.max(0, Math.ceil((new Date('2027-03-31T23:59:59') - Date.now()) / 86400000));
+
+// Angka berjalan saat terlihat di layar
+const amati = new IntersectionObserver(daftar => daftar.forEach(d => {
+  if (!d.isIntersecting) return;
+  amati.unobserve(d.target);
+  const el = d.target, mulai = performance.now();
+  const jalan = t => {
+    const k = Math.max(0, Math.min((t - mulai) / 1400, 1));
+    el.textContent = Math.round(el.dataset.n * k).toLocaleString('id-ID') + (el.dataset.s || '');
+    if (k < 1) requestAnimationFrame(jalan);
+  };
+  requestAnimationFrame(jalan);
+}));
+document.querySelectorAll('[data-n]').forEach(el => amati.observe(el));
+
+// Formulir pendaftaran
+$('formDaftar').onsubmit = e => {
+  e.preventDefault();
+  const form = e.target;
+  if (!form.checkValidity()) { form.classList.add('was-validated'); return; }
+  bootstrap.Modal.getInstance($('daftar')).hide();
+  form.reset();
+  form.classList.remove('was-validated');
+  bootstrap.Toast.getOrCreateInstance($('toast')).show();
+};
+
+// Mode siang / malam
+function aturTema(mode) {
+  document.documentElement.dataset.bsTheme = mode;
+  $('tombolTema').textContent = mode === 'dark' ? '☀️ Siang' : '🌙 Malam';
+}
+$('tombolTema').onclick = () => aturTema(document.documentElement.dataset.bsTheme === 'dark' ? 'light' : 'dark');
+aturTema('light');
+tampil('semua');
+</script>
+</body>
+</html>
